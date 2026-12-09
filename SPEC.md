@@ -20,12 +20,16 @@
   drained), the phone's voice is real (battery %), and the twist "we're both running
   on empty" ties the two halves together. Still slightly loose in the middle.
 
-### v3 (final)
-"You told four people you're going to bed, then kept scrolling for an hour. I'm at 3% — we're both running on empty."
-- Tightened: "kept scrolling" is more damning and more true than "scrolled"; the
-  parallel structure (you lied / I drained) makes the punchline land on the second
-  read too. One line, one idea, phone's own voice, battery truth, earned surprise:
-  the phone isn't judging from above, it's in the same exhausted boat.
+### v4 (revision pass, edit 1 — setup sharpened)
+"You told four people 'going to bed now' and then scrolled until 2 a.m. I'm at 3% — we're both running on empty."
+- More specific and vivid: the quoted goodnight and the concrete "2 a.m." make the
+  phone's observation feel witnessed rather than summarized.
+
+### v5 (final, edit 2 — punchline tightened)
+"You told four people 'going to bed now' and then scrolled until 2 a.m. I'm at 3% — and so are you."
+- Cut "we're both running on empty" to "and so are you": the turn lands harder,
+  the parallel (phone drained / owner drained) is sharper, and the line is shorter
+  (98 chars). One line, one idea, phone's own voice, battery truth, earned surprise.
 
 ## Why this line should win a pairwise vote
 1. The phone speaks, in first person, and is funny — not a description of a phone.
@@ -36,7 +40,7 @@
 5. Short, repeatable, survives a second read (the parallel gets better, not worse).
 
 ## Implementation
-- `main.ts`: deterministically writes the v3 text (no trailing newline) to
+- `main.ts`: deterministically writes the v5 text (no trailing newline) to
   `/output/entry.txt`, creating `/output` if needed. No network, no randomness,
   no external input.
 - `runner.ts`: runs `main.ts` via `node main.ts` (Node 22 strips types natively).
